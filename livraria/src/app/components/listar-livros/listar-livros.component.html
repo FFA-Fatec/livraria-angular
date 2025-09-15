@@ -1,0 +1,6 @@
+<h2>Lista de Livros</h2>
+<ul>
+  <li *ngFor="let livro of livros">
+    <strong>{{ livro.titulo }}</strong> - {{ livro.autor }} ({{ livro.ano }})
+  </li>
+</ul>

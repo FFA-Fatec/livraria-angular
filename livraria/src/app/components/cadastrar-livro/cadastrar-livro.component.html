@@ -1,0 +1,10 @@
+<h2>Cadastrar Livro</h2>
+<form (ngSubmit)="cadastrar()">
+  <input [(ngModel)]="livro.titulo" name="titulo" placeholder="Título" required />
+  <input [(ngModel)]="livro.autor" name="autor" placeholder="Autor" required />
+  <input [(ngModel)]="livro.ano" name="ano" placeholder="Ano" type="number" required />
+  <input [(ngModel)]="livro.editora" name="editora" placeholder="Editora" required />
+  <input [(ngModel)]="livro.genero" name="genero" placeholder="Gênero" required />
+  <textarea [(ngModel)]="livro.descricao" name="descricao" placeholder="Descrição"></textarea>
+  <button type="submit">Cadastrar</button>
+</form>
